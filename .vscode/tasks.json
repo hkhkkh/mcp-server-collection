@@ -1,0 +1,14 @@
+{
+  "inputs": [],
+  "servers": {
+    "github": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "type": "http"
+    },
+    "weather-server": {
+      "type": "stdio",
+      "command": "C:/Python313/python.exe",
+      "args": ["c:/Users/yangh/OneDrive/Desktop/MCP/main.py"]
+    }
+  }
+}
